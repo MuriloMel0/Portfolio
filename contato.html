@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contato | Murilo Melo – Engenharia de Software</title>
+<meta name="description" content="Perfil profissional de Murilo Melo, engenheiro de software.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen flex flex-col">
+
+<header class="border-b-2 border-[#10213a] bg-white">
+  <div class="max-w-5xl mx-auto px-5 py-4 flex flex-wrap items-center justify-between gap-3">
+    <a href="index.html" class="titulo text-xl font-extrabold">Murilo Melo<span class="text-[#2b59ff]">.dev</span></a>
+    <nav aria-label="Menu principal" class="flex flex-wrap gap-x-6 gap-y-1">
+      <a class="nav-link" href="index.html">Sobre mim</a>
+      <a class="nav-link" href="experiencias.html">Experiências</a>
+      <a class="nav-link" href="contato.html" aria-current="page">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main class="flex-1 w-full max-w-5xl mx-auto px-5 py-12">
+
+<h1 class="text-4xl sm:text-5xl font-extrabold">Vamos conversar?</h1>
+<p class="mt-4 text-lg max-w-prose">Tem uma proposta de trabalho, uma dúvida ou quer trocar ideias sobre tecnologia? Preencha o formulário e eu respondo assim que possível.</p>
+
+<div class="mt-10 grid md:grid-cols-3 gap-10">
+  <form class="md:col-span-2 space-y-5" action="#" method="post" onsubmit="event.preventDefault(); document.getElementById('ok').hidden=false; this.reset();">
+    <div>
+      <label for="nome" class="block font-semibold mb-1">Nome completo</label>
+      <input class="campo" type="text" id="nome" name="nome" required autocomplete="name">
+    </div>
+    <div>
+      <label for="email" class="block font-semibold mb-1">E-mail</label>
+      <input class="campo" type="email" id="email" name="email" required autocomplete="email">
+    </div>
+    <div>
+      <label for="assunto" class="block font-semibold mb-1">Assunto</label>
+      <select class="campo" id="assunto" name="assunto">
+        <option>Proposta de trabalho</option>
+        <option>Parceria em projeto</option>
+        <option>Dúvida ou feedback</option>
+      </select>
+    </div>
+    <div>
+      <label for="mensagem" class="block font-semibold mb-1">Mensagem</label>
+      <textarea class="campo" id="mensagem" name="mensagem" rows="6" required></textarea>
+    </div>
+    <button class="btn" type="submit">Enviar mensagem</button>
+    <p id="ok" hidden class="font-semibold text-[#14703a]" role="status">Mensagem enviada! Obrigado pelo contato.</p>
+  </form>
+
+  <aside class="space-y-5">
+    <h2 class="text-xl font-extrabold">Outros canais</h2>
+    <p><span class="font-semibold block">E-mail</span><a class="underline" href="mailto:murilocunhamenezesmelo@gmail.com">murilocunhamenezesmelo@gmail.com</a></p>
+    <p><span class="font-semibold block">GitHub</span><a class="underline" href="https://github.com/MuriloMel0">github.com/MuriloMel0</a></p>
+    <p><span class="font-semibold block">LinkedIn</span><a class="underline" href="https://www.linkedin.com/in/murilo-melo-8a225140a/">https://www.linkedin.com/in/murilo-melo</a></p>
+  </aside>
+</div>
+
+</main>
+
+<footer class="bg-[#10213a] text-[#c9d3e2]">
+  <div class="max-w-5xl mx-auto px-5 py-6 flex flex-wrap justify-between gap-2 text-sm">
+    <p>© 2026 Murilo Melo. Projeto das disciplinas de Autoria Web e Português.</p>
+    <p>Feito com HTML, CSS e Tailwind.</p>
+  </div>
+</footer>
+</body>
+</html>

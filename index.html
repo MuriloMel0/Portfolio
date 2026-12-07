@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sobre mim | Murilo Melo – Engenharia de Software</title>
+<meta name="description" content="Perfil profissional de Murilo Melo, engenheiro de software.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen flex flex-col">
+
+<header class="border-b-2 border-[#10213a] bg-white">
+  <div class="max-w-5xl mx-auto px-5 py-4 flex flex-wrap items-center justify-between gap-3">
+    <a href="index.html" class="titulo text-xl font-extrabold">Murilo Melo<span class="text-[#2b59ff]">.dev</span></a>
+    <nav aria-label="Menu principal" class="flex flex-wrap gap-x-6 gap-y-1">
+      <a class="nav-link" href="index.html" aria-current="page">Sobre mim</a>
+      <a class="nav-link" href="experiencias.html">Experiências</a>
+      <a class="nav-link" href="contato.html">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main class="flex-1 w-full max-w-5xl mx-auto px-5 py-12">
+
+<section class="grid md:grid-cols-2 gap-10 items-center">
+  <div>
+    <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">Engenharia de software que resolve problemas reais.</h1>
+    <p class="mt-5 text-lg max-w-prose">Sou Murilo Melo, engenheiro de software. Projeto e construo sistemas web confiáveis, de fácil manutenção e pensados para quem vai usá-los.</p>
+    <div class="mt-7 flex flex-wrap gap-3">
+      <a class="btn" href="experiencias.html">Ver experiências</a>
+      <a class="btn btn-sec" href="contato.html">Entrar em contato</a>
+    </div>
+  </div>
+  <div class="editor" aria-label="Resumo do perfil em formato de código">
+    <div class="editor-barra"><i></i><i></i><i></i><span class="ml-2">perfil.ts</span></div>
+<pre><span class="k">const</span> perfil = {
+  nome: <span class="s">"Murilo Melo"</span>,
+  cargo: <span class="s">"Engenheiro de Software"</span>,
+  foco: [<span class="s">"Back-end"</span>, <span class="s">"Web"</span>, <span class="s">"Nuvem"</span>],
+  stack: [<span class="s">"TypeScript"</span>, <span class="s">"Python"</span>,
+          <span class="s">"PostgreSQL"</span>, <span class="s">"Docker"</span>],
+  idiomas: [<span class="s">"Português"</span>, <span class="s">"Inglês"</span>],
+  disponivel: <span class="k">true</span>
+};</pre>
+  </div>
+</section>
+
+<section class="mt-20 grid md:grid-cols-3 gap-10 items-start">
+
+  <div class="md:col-span-1">
+    <h2 class="text-3xl font-extrabold">Quem sou</h2>
+    <img src="foto.png" alt="Foto de Murilo Melo"
+      class="mt-5 w-full max-w-[20rem] h-[24rem] object-cover rounded-2xl border-2 border-[#10213a]">
+  </div>
+
+  <div class="md:col-span-2 space-y-6 pt-10 text-xl leading-relaxed">
+    <p>
+      Desde cedo me interessei por entender como as coisas funcionam por dentro. Esse interesse me levou à programação e, depois, à Engenharia de Software, área em que combino lógica, criatividade e trabalho em equipe.
+    </p>
+
+    <p>
+      Acredito que um bom software começa por uma boa conversa: entender o problema, ouvir os usuários e só então escolher as ferramentas. Por isso valorizo código limpo, testes automatizados e documentação clara.
+    </p>
+
+    <p>
+      Meu objetivo é atuar em projetos que gerem impacto na vida das pessoas, aprendendo continuamente e compartilhando conhecimento com a comunidade.
+    </p>
+  </div>
+
+</section>
+
+<section class="mt-20">
+  <h2 class="text-3xl font-extrabold">Competências</h2>
+  <div class="mt-8 grid sm:grid-cols-2 gap-x-12 gap-y-8">
+    <div>
+      <h3 class="text-xl font-semibold">Técnicas</h3>
+      <p class="mt-2">Desenvolvimento web com HTML, CSS, JavaScript e TypeScript; APIs REST em Python e Node.js; bancos de dados relacionais; versionamento com Git; contêineres com Docker.</p>
+    </div>
+    <div>
+      <h3 class="text-xl font-semibold">Profissionais</h3>
+      <p class="mt-2">Comunicação clara, trabalho em equipe, resolução de problemas, organização do tempo e metodologias ágeis como Scrum e Kanban.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="bg-[#10213a] text-[#c9d3e2]">
+  <div class="max-w-5xl mx-auto px-5 py-6 flex flex-wrap justify-between gap-2 text-sm">
+    <p>© 2026 Murilo Melo. Projeto das disciplinas de Autoria Web e Português.</p>
+    <p>Feito com HTML, CSS e Tailwind.</p>
+  </div>
+</footer>
+</body>
+</html>
