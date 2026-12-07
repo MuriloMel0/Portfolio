@@ -55,24 +55,73 @@
   </div>
 </section>
 
-<section class="mt-16">
-  <h2 class="text-2xl font-extrabold">Projetos em destaque</h2>
+<h2 class="text-2xl font-extrabold">Projetos em destaque</h2>
+  <p class="mt-3 max-w-prose">Três ideias que combinam inteligência artificial, dados e impacto social. Os esboços mostram como cada solução deve ficar.</p>
   <div class="mt-8 grid md:grid-cols-3 gap-6">
-    <article class="bg-white border-2 border-[#10213a] rounded-xl p-6">
-      <h3 class="text-lg font-semibold">Agenda Escolar</h3>
-      <p class="mt-2 text-sm">Aplicativo web para organizar tarefas e provas, com lembretes automáticos para os estudantes.</p>
-      <p class="mt-3 text-sm font-semibold text-[#2b59ff]">HTML, CSS, JavaScript</p>
+
+    <!-- PROJETO 1: LibrasAI -->
+    <article class="bg-white border-2 border-[#10213a] rounded-xl overflow-hidden flex flex-col">
+      <div class="relative h-44 bg-[#0e1a2f] border-b-2 border-[#10213a]" aria-hidden="true">
+        <div class="absolute top-4 left-1/2 -translate-x-1/2 w-14 h-14 rounded-full bg-[#16264a] border-2 border-[#3a4d78]"></div>
+        <div class="absolute top-[4.5rem] left-1/2 -translate-x-1/2 w-28 h-12 rounded-t-3xl bg-[#16264a] border-2 border-[#3a4d78]"></div>
+        <!-- pontos de rastreamento da mão -->
+        <span class="absolute left-[18%] top-[45%] w-2.5 h-2.5 rounded-full bg-[#ffb400]"></span>
+        <span class="absolute left-[22%] top-[34%] w-2.5 h-2.5 rounded-full bg-[#ffb400]"></span>
+        <span class="absolute left-[27%] top-[28%] w-2.5 h-2.5 rounded-full bg-[#ffb400]"></span>
+        <span class="absolute left-[32%] top-[34%] w-2.5 h-2.5 rounded-full bg-[#ffb400]"></span>
+        <span class="absolute left-[30%] top-[48%] w-2.5 h-2.5 rounded-full bg-[#ffb400]"></span>
+        <span class="absolute left-[25%] top-[58%] w-2.5 h-2.5 rounded-full bg-[#ffb400]"></span>
+        <div class="absolute left-[14%] top-[24%] w-24 h-24 border-2 border-dashed border-[#ffb400] rounded-lg"></div>
+        <div class="absolute bottom-3 inset-x-3 bg-black/70 text-white text-xs font-mono px-3 py-2 rounded">“Olá, tudo bem?”</div>
+      </div>
+      <div class="p-6 flex-1">
+        <h3 class="text-lg font-semibold">LibrasAI</h3>
+        <p class="mt-2 text-sm">Tradutor de Libras em tempo real: a câmera do celular reconhece os sinais e os transforma em texto e voz, para derrubar barreiras de comunicação em escolas, hospitais e repartições públicas.</p>
+        <p class="mt-3 text-sm font-semibold text-[#2b59ff]">Python, TensorFlow, MediaPipe</p>
+      </div>
     </article>
-    <article class="bg-white border-2 border-[#10213a] rounded-xl p-6">
-      <h3 class="text-lg font-semibold">API de Biblioteca</h3>
-      <p class="mt-2 text-sm">API REST para cadastro e empréstimo de livros, com autenticação e documentação.</p>
-      <p class="mt-3 text-sm font-semibold text-[#2b59ff]">Python, PostgreSQL, Docker</p>
+
+    <!-- PROJETO 2: Sertão Inteligente -->
+    <article class="bg-white border-2 border-[#10213a] rounded-xl overflow-hidden flex flex-col">
+      <div class="h-44 bg-[#eef2f7] border-b-2 border-[#10213a] p-4 flex flex-col gap-3" aria-hidden="true">
+        <div class="flex gap-2">
+          <div class="flex-1 bg-white border-2 border-[#10213a] rounded p-2"><div class="text-[10px] text-[#4a5b78]">Umidade do solo</div><div class="text-lg font-bold">32%</div></div>
+          <div class="flex-1 bg-white border-2 border-[#10213a] rounded p-2"><div class="text-[10px] text-[#4a5b78]">Chuva prevista</div><div class="text-lg font-bold">4 mm</div></div>
+        </div>
+        <div class="flex-1 flex items-end gap-1.5 border-b-2 border-[#10213a]">
+          <div class="flex-1 bg-[#2b59ff] h-[80%]"></div><div class="flex-1 bg-[#2b59ff] h-[65%]"></div>
+          <div class="flex-1 bg-[#2b59ff] h-[55%]"></div><div class="flex-1 bg-[#2b59ff] h-[40%]"></div>
+          <div class="flex-1 bg-[#ffb400] h-[30%]"></div><div class="flex-1 bg-[#ffb400] h-[22%]"></div>
+        </div>
+        <div class="bg-[#ffb400] text-[#10213a] text-xs font-semibold px-2 py-1 rounded">Alerta: risco de seca alto</div>
+      </div>
+      <div class="p-6 flex-1">
+        <h3 class="text-lg font-semibold">Sertão Inteligente</h3>
+        <p class="mt-2 text-sm">Plataforma que une sensores de baixo custo e inteligência artificial para prever períodos de seca e orientar pequenos agricultores do semiárido sobre quando plantar, irrigar e armazenar água.</p>
+        <p class="mt-3 text-sm font-semibold text-[#2b59ff]">Python, ESP32 (IoT), PostgreSQL, React</p>
+      </div>
     </article>
-    <article class="bg-white border-2 border-[#10213a] rounded-xl p-6">
-      <h3 class="text-lg font-semibold">Painel de Consumo</h3>
-      <p class="mt-2 text-sm">Painel que mostra o consumo de energia de uma residência em gráficos simples de entender.</p>
-      <p class="mt-3 text-sm font-semibold text-[#2b59ff]">TypeScript, Tailwind</p>
+
+    <!-- PROJETO 3: EduAdapt -->
+    <article class="bg-white border-2 border-[#10213a] rounded-xl overflow-hidden flex flex-col">
+      <div class="relative h-44 bg-[#16264a] border-b-2 border-[#10213a] p-4" aria-hidden="true">
+        <div class="flex items-center justify-between text-[10px] text-[#9fb3d6] font-mono"><span>Trilha: Matemática</span><span>Nível 3</span></div>
+        <div class="mt-2 h-2 bg-[#0e1a2f] rounded"><div class="h-2 w-3/5 bg-[#ffb400] rounded"></div></div>
+        <div class="mt-5 flex items-center">
+          <div class="w-7 h-7 rounded-full bg-[#2b59ff] border-2 border-white"></div><div class="flex-1 h-1 bg-[#2b59ff]"></div>
+          <div class="w-7 h-7 rounded-full bg-[#2b59ff] border-2 border-white"></div><div class="flex-1 h-1 bg-[#2b59ff]"></div>
+          <div class="w-9 h-9 rounded-full bg-[#ffb400] border-2 border-white"></div><div class="flex-1 h-1 bg-[#3a4d78]"></div>
+          <div class="w-7 h-7 rounded-full bg-[#3a4d78] border-2 border-[#6f84ad]"></div>
+        </div>
+        <div class="absolute bottom-3 inset-x-4 bg-[#0e1a2f] text-[#d7e2f5] text-xs px-3 py-2 rounded">Dica da IA: revise frações antes de seguir.</div>
+      </div>
+      <div class="p-6 flex-1">
+        <h3 class="text-lg font-semibold">EduAdapt</h3>
+        <p class="mt-2 text-sm">Plataforma de ensino adaptativo que usa IA para ajustar exercícios e explicações ao ritmo de cada aluno, ajudando professores de escolas públicas a identificar dificuldades cedo.</p>
+        <p class="mt-3 text-sm font-semibold text-[#2b59ff]">TypeScript, React, Python, PostgreSQL</p>
+      </div>
     </article>
+
   </div>
 </section>
 
